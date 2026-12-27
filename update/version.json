@@ -1,8 +1,8 @@
 {
- "code": 15,
- "name": "0.9",
- "notes": "Texts from your iPhone, and real weather on your home screen.",
- "file": "aqua-launcher-0.9.apk",
- "size": 1254507,
- "sha256": "1260e559f69a2ae950d9e7d8b80c005583ec8975c0de0b169680a8c8ae073d3f"
+ "code": 16,
+ "name": "1.0",
+ "notes": "New Aqua lock screen. Turn it on in Aqua settings.",
+ "file": "aqua-launcher-1.0.apk",
+ "size": 1264400,
+ "sha256": "4e2f3c2490bc9c47b13871a5fb06fe2a9b9dcae19e46ffa403c04c74c55fcd5b"
 }
