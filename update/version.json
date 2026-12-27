@@ -1,8 +1,8 @@
 {
- "code": 14,
- "name": "0.8",
- "notes": "Connect your iPhone: see who's calling, answer, hang up and dial from Aqua 01.",
- "file": "aqua-launcher-0.8.apk",
- "size": 1230647,
- "sha256": "3d67daa518e12fbabdd03fe912ec0fe6d548d1cc34f77a9030ee3299f4f730eb"
+ "code": 15,
+ "name": "0.9",
+ "notes": "Texts from your iPhone, and real weather on your home screen.",
+ "file": "aqua-launcher-0.9.apk",
+ "size": 1254507,
+ "sha256": "1260e559f69a2ae950d9e7d8b80c005583ec8975c0de0b169680a8c8ae073d3f"
 }
