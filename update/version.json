@@ -1,8 +1,8 @@
 {
- "code": 16,
- "name": "1.0",
- "notes": "New Aqua lock screen. Turn it on in Aqua settings.",
- "file": "aqua-launcher-1.0.apk",
- "size": 1264400,
- "sha256": "4e2f3c2490bc9c47b13871a5fb06fe2a9b9dcae19e46ffa403c04c74c55fcd5b"
+ "code": 17,
+ "name": "1.1",
+ "notes": "Customize your lock screen: move things around, change the clock and add widgets.",
+ "file": "aqua-launcher-1.1.apk",
+ "size": 1270210,
+ "sha256": "9d6bef219ca2e80e241cc18bc7f590db65715e0e35db923f223ec12ba9b4741d"
 }
